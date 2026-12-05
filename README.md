@@ -36,3 +36,10 @@ src/
 │   └── VentanaJuego.java           # Tablero gráfico de batalla, barras de PS, mano y registro de eventos
 └── controlador/                    # Intermediario que valida acciones y actualiza modelo y vista
     └── ControladorJuego.java       # Coordina el flujo de preparación, turnos, ataques y fin de partida
+
+
+INICIAR EL CODIGO: javac -d bin src/modelo/.java src/vista/.java src/controlador/*.java src/Main.java
+
+java -cp bin Main
+
+SELECCION DE MODO DE JUEGO: Ingresa 1 para jugar en Consola. Ingresa 2 para jugar en Interfaz Gráfica.
